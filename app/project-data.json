@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Atlas onboarding",
+      "owner": "Maya Chen",
+      "status": "On track",
+      "recentActivity": "Completed the first-run checklist and shared it for team review.",
+      "priority": "High",
+      "summary": "Make it easier for new customers to get started with Atlas."
+    },
+    {
+      "name": "Insights dashboard",
+      "owner": "Jordan Lee",
+      "status": "In progress",
+      "recentActivity": "Connected the usage metrics endpoint; chart polish is next.",
+      "priority": "Medium",
+      "summary": "Bring key product usage trends together in one view."
+    },
+    {
+      "name": "Accessibility refresh",
+      "owner": "Sam Rivera",
+      "status": "At risk",
+      "recentActivity": "Keyboard and screen-reader testing found two issues to resolve.",
+      "priority": "High",
+      "summary": "Improve accessibility across the account and settings flows."
+    },
+    {
+      "name": "Community templates",
+      "owner": "Avery Patel",
+      "status": "Planned",
+      "recentActivity": "Collected template requests and drafted the initial scope.",
+      "priority": "Low",
+      "summary": "Help teams share reusable project templates with the community."
+    }
+  ]
+}
